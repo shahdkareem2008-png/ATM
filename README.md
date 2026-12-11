@@ -28,11 +28,9 @@ We divided the program into focused functions so every part of the logic is clea
 * **Main Loop & Routing (`main`, `do-while`, `switch`) ⚙️:** Reads the user's name with `getline`, runs the menu inside a `do-while` loop with choice validation (`1` to `4`) and `continue`, routes actions through `switch`, exits cleanly when `isActive` becomes `false`, and calls `showLimitsSummary()` before ending.
 
 ---
-
 ### ▶️ How to Run 🖥️
 1. Open `atm_simulator.cpp` in your C++ environment (such as Visual Studio).
 2. Build and run the project in the console window.
 3. Enter your name and test checking balance, depositing, withdrawing, and exiting.
-```[cite: 7]
 
 خدي ده كوبي وحطيه في الملف، وأول ما تخلصي وتبعتي لي رابط GitHub (وتقولي إنك جاهزة للـ PDF) هنكمل على طول!
