@@ -33,4 +33,3 @@ We divided the program into focused functions so every part of the logic is clea
 2. Build and run the project in the console window.
 3. Enter your name and test checking balance, depositing, withdrawing, and exiting.
 
-خدي ده كوبي وحطيه في الملف، وأول ما تخلصي وتبعتي لي رابط GitHub (وتقولي إنك جاهزة للـ PDF) هنكمل على طول!
